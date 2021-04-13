@@ -11,6 +11,6 @@ ROOTは欧州原子核研究機構(CERN)によって開発されているデー�
 YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2021/index.html
 
 ## 参加方法
-[2021年度ROOT講習会 登録フォーム](https://forms.gle/FQAFfej8EGKGgE6m6) にて登録をお願いします。
+[2021年度ROOT講習会 登録フォーム](https://github.com/ymap-team/ROOT2021/wiki) にて登録をお願いします。
 その後、連絡用チャットツールSlackへ招待します。講習会は、ビデオ会議Zoomを使って行い、講習会中を含めた質問等の受付はSlackを通じて行います。
 Zoomの配信情報はどなたでも確認いただけますが、質問等は全てSlack内で行いますので、必要な方は必ず登録をお願いします。
