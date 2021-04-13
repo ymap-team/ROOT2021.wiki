@@ -15,9 +15,9 @@ YMAP イベントページ http://www.icrr.u-tokyo.ac.jp/YMAP/event/root2021/ind
 その後、連絡用チャットツールSlackへ招待します。講習会は、ビデオ会議Zoomを使って行い、講習会中を含めた質問等の受付はSlackを通じて行います。
 Zoomの配信情報はどなたでも確認いただけますが、質問等は全てSlack内で行いますので、必要な方は必ず登録をお願いします。
 
-## 世話人
+## 問合せ先
 
-細川 佳志
+世話人：細川 佳志
 hosokawa_at_awa.tohoku.ac.jp
 
 ## リンク集
