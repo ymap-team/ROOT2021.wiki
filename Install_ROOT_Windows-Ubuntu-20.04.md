@@ -7,7 +7,7 @@
 WindowsにUbuntuをインストールする。
 
 Microsoft公式の解説: [https://docs.microsoft.com/ja-jp/windows/wsl/install-win10](https://docs.microsoft.com/ja-jp/windows/wsl/install-win10)
-
+(手動インストールの手順から実行する)
 PowerShellを管理者で起動し、以下のコマンドを実行する。
 
 ```
