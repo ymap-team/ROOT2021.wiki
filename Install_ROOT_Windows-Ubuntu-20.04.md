@@ -1,7 +1,6 @@
-2020年からのCopy: 準備中
 
-バグ・間違いを見つけた人は[#quasi_begginer](https://app.slack.com/client/T01131NQN5S/C012JAT7BUZ/)で報告してください。
-途中でうまくいかなかった人は [#質問](https://app.slack.com/client/T01131NQN5S/C0115GY7ZB9)で質問してください。
+バグ・間違いを見つけた人はGitHubのIssueで報告してください。
+途中でうまくいかなかった人はGitHubのIssueで質問してください。
 
 ## Ubuntu 20.04 LTSのインストール
 
@@ -109,7 +108,7 @@ $ xeyes
 
 詳細は[CERNのBuilding ROOT](https://root.cern.ch/building-root)を参考にして欲しい。
 
-水越氏のテキストを参考に、ROOT v6.22.02 をコンパイル方法を説明する。
+水越氏のテキストを参考に、ROOT v6.22.09 をコンパイル方法を説明する。
 
 ROOTのソースコードをホームディレクトリにダウンロードし、展開する。
 ```
@@ -117,11 +116,11 @@ $ cd ~
 $ mkdir root_build
 $ cd root_build
 $ pwd
-$ wget https://root.cern/download/root_v6.22.02.source.tar.gz
-$ tar zxvf root_v6.22.02.source.tar.gz
+$ wget https://root.cern/download/root_v6.22.09.source.tar.gz
+$ tar zxvf root_v6.22.09.source.tar.gz
 $ mkdir build
 $ ls
-# build  root-6.22.02  root_v6.22.02.source.tar.gz と出力されるはず
+# build  root-6.22.09  root_v6.22.09.source.tar.gz と出力されるはず
 $ cd build/
 ```
 
@@ -147,7 +146,7 @@ $ sudo apt -y install libgsl-dev
 cmakeする
 
 ```
-$ cmake ../root-6.22.02 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.02
+$ cmake ../root-6.22.02 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.09
 ```
 
 最後の方で以下のように出力されてれば成功
@@ -166,7 +165,7 @@ $ sudo make install
 ROOTのパスを通すため、`~/.bashrc`に以下の4行を追記する。
 
 ```
-export ROOTSYS=/opt/root/6.22.02
+export ROOTSYS=/opt/root/6.22.09
 cd $ROOTSYS
 source bin/thisroot.sh
 cd - > /dev/null
@@ -188,10 +187,10 @@ $ root
 以下のように表示されればOK
 ```
    ------------------------------------------------------------------
-  | Welcome to ROOT 6.20/04                        https://root.cern |
+  | Welcome to ROOT 6.22/09                        https://root.cern |
   | (c) 1995-2020, The ROOT Team; conception: R. Brun, F. Rademakers |
   | Built for linuxx8664gcc on Apr 01 2020, 08:28:48                 |
-  | From tags/v6-20-04@v6-20-04                                      |
+  | From tags/v6-22-09@v6-22-09                                      |
   | Try '.help', '.demo', '.license', '.credits', '.quit'/'.q'       |
    ------------------------------------------------------------------
 ```
@@ -207,7 +206,7 @@ ROOTのインタラクティブモード内で、`.demo` を実行し、`Help De
 何らかのトラブルが起きて、ROOTを削除したい場合、Ubuntu内で以下のコマンドを実行する。
 
 ```
-$ sudo rm -rf /opt/root/6.22.02
+$ sudo rm -rf /opt/root/6.22.09
 $ cd ~
 $ rm -rf root_build/
 ```
