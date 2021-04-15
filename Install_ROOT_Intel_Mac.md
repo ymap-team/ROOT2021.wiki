@@ -1,0 +1,1 @@
+# Install ROOT for Intel Mac
