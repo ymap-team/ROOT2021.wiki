@@ -76,7 +76,8 @@ $ sudo apt -y install build-essential cmake
 
 Windows側にX-Serverとして[VcXsrv](https://sourceforge.net/projects/vcxsrv/)をインストールする。インストール前に色々警告が出るが無視する。
 
-スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。何も考えずに次へ->次へ->次へ->完了。
+スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。
+次へ->次へ->次へ->完了とすすめる.
 
 Ubuntu上で、xfce4パッケージをインストールする。途中で dgm3 か lightdm と聞かれるが、dgm3で良いだろう。
 
@@ -103,6 +104,8 @@ $ xeyes
 ```
 
 注: Ubuntu上のROOTでグラフを表示させるなどのGUIを使う前に、必ずVcXsrv(VcXsrv->XLaunch)の起動を確認しておく。確認方法はタスクバーで「X」っぽい表示のアイコンがあることを確認する。`Can't open display: :0.0`というエラーが出たら上記の通りVcXsrvを起動する。
+起動していてもダメな場合は, [こちら](https://qiita.com/Engr_Coal33/items/6aabb6932b53bd43b843)
+
 
 ## ROOT6をビルド・インストールする
 
@@ -146,7 +149,7 @@ $ sudo apt -y install libgsl-dev
 cmakeする
 
 ```
-$ cmake ../root-6.22.02 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.08
+$ cmake ../root-6.22.08 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.08
 ```
 
 最後の方で以下のように出力されてれば成功
