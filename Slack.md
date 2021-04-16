@@ -26,7 +26,8 @@ Slackを開くと、講師の一人でSlackの管理者の水越さんから、�
 
 <img src="https://user-images.githubusercontent.com/18530814/79628159-8b850d00-8179-11ea-9f65-46c19cee6d4d.png" width="600" border="3" />
 
-<img src="https://user-images.githubusercontent.com/18530814/79628209-e74f9600-8179-11ea-832e-2ea4fc66609a.png" width="600" />
+<img width="947" src="https://user-images.githubusercontent.com/62868690/114988246-16096500-9ed1-11eb-8741-8e65cc6eb984.png">
+
 
 ### チュートリアル
 
