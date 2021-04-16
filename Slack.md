@@ -20,11 +20,11 @@ https://join.slack.com/t/ymaproot2021/shared_invite/zt-p1tcj6va-N0vt~Mmk2WLAgSaO
 
 ### 自己紹介
 
-Slackを開くと、講師の一人でSlackの管理者の水越さんから、メッセージが届いていますので、まずは自己紹介用チャンネルで自己紹介をしてみましょう。**#self-introduction** のように、**#** で始まるテキストはチャンネル名で、クリックするとそのチャンネルに移動することが出来ます。
-
+Slackを開いたら、まずは自己紹介用チャンネルで自己紹介をしてみましょう
+**#self-introduction** のように、**#** で始まるテキストはチャンネル名で、クリックするとそのチャンネルに移動することが出来ます。
 移動したら、下の方に投稿画面があるので、自己紹介を書き、右側の紙飛行機ボタンで投稿できます。
 
-<img src="https://user-images.githubusercontent.com/18530814/79628159-8b850d00-8179-11ea-9f65-46c19cee6d4d.png" width="600" border="3" />
+<img width="332" src="https://user-images.githubusercontent.com/62868690/114988515-608ae180-9ed1-11eb-8de6-0cdaf90770be.png">
 
 <img width="947" src="https://user-images.githubusercontent.com/62868690/114988246-16096500-9ed1-11eb-8741-8e65cc6eb984.png">
 
