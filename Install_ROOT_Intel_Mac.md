@@ -7,11 +7,12 @@
 ### 1. 自力でコンパイルする方法
 まず, Macでターミナル (Terminal.app)を起動する.
 コマンドが打ち込める画面になると, 以下を実行する.
+
 ```
 sudo xcode-select --install
 ```
 いろいろ言われるので, 指示に従う. パスワードを要求されると, Macのパスワードをいれる. (この際, セキュリティの理由でターミナルには何も表示されないことがおおい)
-```
+
 homebrewをいれる.
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -65,3 +66,13 @@ echo 'cd $ROOTSYS/bin' >> .bashrc
 echo 'source thisroot.sh' >> .bashrc
 echo 'cd' >> .bashrc
 ```
+
+
+### 2. パッケージマネージャーで入れる方法
+1. と同様に, homebrewをいれると,
+```
+brew install root
+```
+
+### 3. Virtual machine でやる方法
+Geant4 virtual machineにROOTも入っているので, こちらをつかう
