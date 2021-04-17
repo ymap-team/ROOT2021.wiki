@@ -80,7 +80,7 @@ Windows側にX-Serverとして[VcXsrv](https://sourceforge.net/projects/vcxsrv/)
 スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。
 次へ->次へ->次へ->完了とすすめる.
 
-Ubuntu上で、xfce4パッケージをインストールする。途中で dgm3 か lightdm と聞かれるが、dgm3で良いだろう。
+Ubuntu上で、xfce4パッケージをインストールする。途中で dgm3 か lightdm かと聞かれるが、dgm3で良いだろう。
 
 ```
 $ sudo apt -y install xfce4-terminal xfce4
