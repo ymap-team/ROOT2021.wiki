@@ -1,4 +1,5 @@
-
+Original author: 吉本さん
+Modified : 水越 (2020. Apr. 17)
 バグ・間違いを見つけた人はGitHubのIssueで報告してください。
 途中でうまくいかなかった人はGitHubのIssueで質問してください。
 
