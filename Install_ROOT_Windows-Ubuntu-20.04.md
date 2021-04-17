@@ -104,7 +104,9 @@ xeyesでマウスを追随する目ん玉が表示されればOK。
 $ xeyes
 ```
 
-注: Ubuntu上のROOTでグラフを表示させるなどのGUIを使う前に、必ずVcXsrv(VcXsrv->XLaunch)の起動を確認しておく。確認方法はタスクバーで「X」っぽい表示のアイコンがあることを確認する。`Can't open display: :0.0`というエラーが出たら上記の通りVcXsrvを起動する。
+目玉の右上の×で閉じる。
+
+注: Ubuntu上のROOTでグラフを表示させるなどのGUIを使う前に、必ずVcXsrv(VcXsrv->XLaunch)の起動を確認しておく。確認方法はタスクバーで「X」っぽい表示のアイコンがあることを確認する。`Error: Can't open display: 0.0` というエラーが出たら上記の通りVcXsrvを起動する。
 起動していてもダメな場合は, [こちら](https://qiita.com/Engr_Coal33/items/6aabb6932b53bd43b843)
 
 
@@ -154,8 +156,11 @@ $ cmake ../root-6.22.08 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.08
 ```
 
 最後の方で以下のように出力されてれば成功
-> -- Enabled support for:  asimage builtin_afterimage builtin_clang builtin_llvm builtin_lz4 builtin_lzma builtin_openssl builtin_pcre builtin_tbb builtin_vdt builtin_xrootd builtin_xxhash builtin_zstd clad dataframe exceptions gdml http imt mathmore mlp opengl pyroot roofit runtime_cxxmodules shared ssl tmva tmva-cpu spectrum vdt x11 xrootd
 
+> -- Enabled support for:  asimage builtin_afterimage builtin_clang builtin_llvm builtin_lz4 builtin_lzma builtin_pcre builtin_tbb builtin_vdt builtin_xrootd builtin_xxhash builtin_zstd clad dataframe exceptions gdml http imt mathmore mlp opengl pyroot roofit runtime_cxxmodules shared ssl tmva tmva-cpu spectrum vdt x11 xrootd<br>
+> -- Configuring done<br>
+> -- Generating done<br>
+> -- Build files have been written to: /home/YourName/root_build/build
 
 makeする。自分のパソコンのCPUのスレッド数が分かる場合は、`$ make -j n_thread`とする。例えば8スレッドある場合は`$ make -j 8`とする。makeはかなり時間がかかる。(当方の環境で`-j 8`を付けても1時間ほどかかった)
 ```
