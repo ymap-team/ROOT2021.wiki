@@ -78,7 +78,7 @@ $ sudo apt -y install build-essential cmake
 Windows側にX-Serverとして[VcXsrv](https://sourceforge.net/projects/vcxsrv/)をインストールする。インストール前に色々警告が出るが無視する。
 
 スタートメニューから、VcXsrv (メニュー上ではVcXsrv->XLaunch)を起動する。
-次へ->次へ->次へ->完了とすすめる.
+次へ->次へ->次へ->完了とすすめる。Windows セキュリティの重要な警告はアクセスを許可する。
 
 Ubuntu上で、xfce4パッケージをインストールする。途中で dgm3 か lightdm かと聞かれるが、dgm3で良いだろう。
 
