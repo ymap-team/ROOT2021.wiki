@@ -37,7 +37,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 ## 事前の準備
 
-PowerShellで `wsl --list --verbose` を実行してversionが1であることを確認する。2の場合はGUIのところで少しややこしい。
+PowerShellで `wsl --list --verbose` を実行してwslのversionが1であることを確認する。2の場合はGUIのところで少しややこしい。
 
 ```
 PS C:\Users\YourName> wsl --list --verbose
@@ -45,7 +45,7 @@ PS C:\Users\YourName> wsl --list --verbose
 * Ubuntu-20.04    Running         1
 ```
 
-Ubuntuのバージョンを確認しておく。以下、`$`から始まるコマンドは、断りのない限りUbuntuの端末上のコマンドである。`$`は入力する必要はない。
+Ubuntuの端末に戻り、Ubuntuのバージョンも確認しておく。以下、`$`から始まるコマンドは、断りのない限りUbuntuの端末上のコマンドである。`$`は入力する必要はない。
 
 ```
 $ cat /etc/lsb-release
