@@ -35,16 +35,20 @@ wget https://root.cern/download/root_v6.22.08.source.tar.gz
 tar xzvf root_v6.22.08.source.tar.gz
 ```
 
+コンパイルの準備
 ```
 mkdir build
 cd build
 cmake ../root-6.22.08 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.08 -DCMAKE_CXX_COMPILER=/usr/local/bin/g++-10 -DCMAKE_C_COMPILER=/usr/local/bin/gcc-10 -Dcocoa=OFF -Dx11=ON -Dmysql=OFF
 ```
 
+なんとなくエラーが出ていなければ, コンパイルする.
+これはマシンの性能によって結構時間がかかる.
 ```
 make -j4
 ```
 
+終わったらインストールする.
 ```
 sudo make install
 ```
