@@ -76,3 +76,4 @@ brew install root
 
 ### 3. Virtual machine でやる方法
 Geant4 virtual machineにROOTも入っているので, こちらをつかう
+https://indico.cern.ch/event/865808/page/19021-geant4-virtual-machine
