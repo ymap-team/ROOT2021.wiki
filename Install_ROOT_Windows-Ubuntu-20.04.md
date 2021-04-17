@@ -1,7 +1,7 @@
 Original author: 吉本さん
 Modified : 水越 (2020. Apr. 17)
-バグ・間違いを見つけた人はGitHubのIssueで報告してください。
-途中でうまくいかなかった人はGitHubのIssueで質問してください。
+バグ・間違いを見つけた人はGitHubの[Issue](https://github.com/ymap-team/ROOT2021/issues/new)で報告してください。
+途中でうまくいかなかった人はGitHubの[Issue](https://github.com/ymap-team/ROOT2021/issues/new)で質問してください。
 
 ## Ubuntu 20.04 LTSのインストール
 
