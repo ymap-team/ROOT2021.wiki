@@ -1,5 +1,5 @@
-Original author: 吉本さん<br>
-Modified : 水越 (2020. Apr. 17)<br>
+Original author: 吉本<br>
+Modified : 水越・吉本 (2020. Apr. 17)<br>
 バグ・間違いを見つけた人はGitHubの[Issue](https://github.com/ymap-team/ROOT2021/issues/new)で報告してください。<br>
 途中でうまくいかなかった人はGitHubの[Issue](https://github.com/ymap-team/ROOT2021/issues/new)で質問してください。<br>
 
@@ -47,7 +47,7 @@ $ cat /etc/lsb-release
 DISTRIB_ID=Ubuntu
 DISTRIB_RELEASE=20.04
 DISTRIB_CODENAME=focal
-DISTRIB_DESCRIPTION="Ubuntu 20.04.1 LTS"
+DISTRIB_DESCRIPTION="Ubuntu 20.04.2 LTS"
 ```
 
 パッケージのリポジトリの参照先を地理的に近い場所に変更する。
