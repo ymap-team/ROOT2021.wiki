@@ -17,6 +17,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 再起動が必要。
 
+
 [Microsoft Store](https://www.microsoft.com/ja-jp/p/ubuntu-2004-lts/9n6svws3rx71)から「Ubuntu 20.04 LTS」をインストールする。Microsoftへのサインインを求められる場合もあるが無視して良い。
 
 スタート画面からUbuntuの端末を起動する。
@@ -35,6 +36,14 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 注: 既にUbuntuをインストール済みで、以下のROOTのインストール作業が最後まで出来なかった人は、一度Ubuntuを削除して再インストールすることを強く勧める。 [#Windows 10からUbuntuを削除したいとき](https://github.com/ymap-team/ROOT2020/wiki/Install_ROOT_Windows#windows-10%E3%81%8B%E3%82%89ubuntu%E3%82%92%E5%89%8A%E9%99%A4%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E3%81%8D) 参照
 
 ## 事前の準備
+
+PowerShellで `wsl --list --verbose` を実行してversionが1であることを確認する。2の場合はGUIのところで少しややこしい。
+
+```
+PS C:\Users\YourName> wsl --list --verbose
+  NAME            STATE           VERSION
+* Ubuntu-20.04    Running         1
+```
 
 Ubuntuのバージョンを確認しておく。以下、`$`から始まるコマンドは、断りのない限りUbuntuの端末上のコマンドである。`$`は入力する必要はない。
 
