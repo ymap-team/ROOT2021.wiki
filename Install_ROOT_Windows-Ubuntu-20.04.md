@@ -86,7 +86,7 @@ Ubuntu上で、xfce4パッケージをインストールする。途中で dgm3 
 $ sudo apt -y install xfce4-terminal xfce4
 ```
 
-`~/.bashrc` を開き、以下の記述を末尾に追加(追記)する。`~/.bashrc` を開くには、 `$ nano ~/.bashrc` が便利だろう。
+`~/.bashrc` を開き、以下の記述を末尾に追加(追記)する。`~/.bashrc` を開くには、 `$ nano ~/.bashrc` が便利だろう。追記と言われたら、既に書かれている文字列はそのままにして、その文字列の途中からではなく新しい行に書くこと。
 
 ```
 export DISPLAY=:0.0
