@@ -18,6 +18,8 @@ Zoomの配信情報はどなたでも確認いただけますが、質問等は�
 ### 第0回 2021/05/06 (木) 17:00--19:00
 * 講師 水越彗太 (mzks@stu.kobe-u.ac.jp)
 * CUI環境入門, ROOTのインストール
+* [資料](https://github.com/ymap-team/ROOT2021/files/6371994/root_lec_2021_mzks_day0.pdf)
+
 ### 第1回 2021/05/13 (木) 17:00--19:00 (延長あり)
 * 講師 水越彗太 (mzks@stu.kobe-u.ac.jp)
 * 解析環境, 解析のすすめかた, ROOTマクロ
