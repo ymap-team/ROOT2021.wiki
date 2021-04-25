@@ -13,6 +13,12 @@ ROOTは欧州原子核研究機構(CERN)によって開発されているデー�
 Zoomの配信情報はどなたでも確認いただけますが、質問等は全てSlack内で行いますので、必要な方は必ず登録をお願いします。
 登録方法は[こちら](https://github.com/ymap-team/ROOT2021/wiki/Slack)にまとめてあります。
 
+また, ROOT講習会第1回までにROOTのインストールをお願いします。
+それぞれの環境へのインストールガイドはこちらです.[MacOS](https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Intel_Mac), [Windows](https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Windows-Ubuntu-20.04)
+うまくいかなければ, Slackの`#質問` チャンネルで質問してください。
+また、第0回で、インストールについて解説します。
+
+
 ## 日程
 講習会は以下の日程で行います。この日程で都合の合わない方向けに、録画した動画も事後配信します。閲覧方法は登録された方に連絡します。
 ### 第0回 2021/05/06 (木) 17:00--19:00
