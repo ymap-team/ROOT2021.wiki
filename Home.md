@@ -6,12 +6,9 @@
 実り多い講習会になるよう，頑張っていきます。
 日程や参加方法の連絡は，基本的にslackで行います。
 zoom linkはslackのみで連絡する予定です。
-----------------------------
 講習会に参加される方は"必ず登録"をお願いします。
-----------------------------
-連絡用コミュニケーションツールSlackの登録方法は以下にまとめてあります。
+連絡用コミュニケーションツールSlackの登録方法は[こちら](https://github.com/ymap-team/ROOT2021/wiki/Slack)にまとめてあります。
 少し長いですが最後まで読んで実践してみてください。
-　https://github.com/ymap-team/ROOT2021/wiki/Slack
 Mac, windows へのROOTインストール方法（[Mac](https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Intel_Mac), [windows](https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Windows-Ubuntu-20.04)）を，水越さんと吉本さんが纏めてくれています。
 各自インストールにチャレンジしてみてください。
 第0回講習会までに出来なければ，その時に一緒にやりましょう。
