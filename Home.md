@@ -12,9 +12,7 @@ zoom linkはslackのみで連絡する予定です。
 連絡用コミュニケーションツールSlackの登録方法は以下にまとめてあります。
 少し長いですが最後まで読んで実践してみてください。
 　https://github.com/ymap-team/ROOT2021/wiki/Slack
-また，以下にMac, windows へのROOTインストール方法を，水越さんと吉本さんが纏めてくれています。
-　https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Intel_Mac
-　https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Windows-Ubuntu-20.04
+Mac, windows へのROOTインストール方法（[Mac](https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Intel_Mac), [windows](https://github.com/ymap-team/ROOT2021/wiki/Install_ROOT_Windows-Ubuntu-20.04)）を，水越さんと吉本さんが纏めてくれています。
 各自インストールにチャレンジしてみてください。
 第0回講習会までに出来なければ，その時に一緒にやりましょう。
 
