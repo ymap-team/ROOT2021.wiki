@@ -252,5 +252,14 @@ wsl --export Ubuntu-20.04 ./Ubuntu-20.04.tar
 sudo apt -y update && sudo apt -y upgrade && sudo apt -y install build-essential cmake && sudo apt -y install xfce4-terminal xfce4 && sudo apt -y install python3-dev libx11-dev libxpm-dev libxft-dev libxext-dev && sudo apt -y install libglu1-mesa-dev freeglut3-dev libgl2ps-dev libglew-dev libftgl-dev && sudo apt -y install libgsl-dev
 ```
 
+## ROOTのコンパイルコマンド一覧
+
+```
+cd ~ && mkdir root_build && cd root_build && wget https://root.cern/download/root_v6.22.08.source.tar.gz && tar zxvf root_v6.22.08.source.tar.gz && mkdir build && cd build/
+cmake ../root-6.22.08 -DCMAKE_INSTALL_PREFIX=/opt/root/6.22.08
+make
+sudo make install
+```
+
 ## 参照元
 [https://phst.hateblo.jp/entry/2019/04/10/102907](https://phst.hateblo.jp/entry/2019/04/10/102907)
