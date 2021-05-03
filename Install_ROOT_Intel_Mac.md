@@ -23,7 +23,6 @@ homebrewをいれる.
 brew install gcc
 brew install cmake
 brew install wget
-brew install tar
 brew install xquartz
 ```
 
