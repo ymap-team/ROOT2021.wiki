@@ -32,6 +32,7 @@ ROOTは欧州原子核研究機構(CERN)によって開発されているデー�
 また、第0回で、インストールについて解説します。
 
 ## Zoom 接続情報
+開始10分前から接続可能です。　<br>
 https://us06web.zoom.us/j/88673015697?pwd=eFYxVEFkUXRKT3czbVdta2FtVWRoZz09　<br>
 ミーティングID: 886 7301 5697　<br>
 パスコード: 815955　<br>
