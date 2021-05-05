@@ -38,6 +38,9 @@ ROOTは欧州原子核研究機構(CERN)によって開発されているデー�
 * 講師 水越彗太 (mzks@stu.kobe-u.ac.jp)
 * CUI環境入門, ROOTのインストール
 * [資料](https://github.com/ymap-team/ROOT2021/files/6419043/root_lec_2021_mzks_day0.pdf)
+* https://us06web.zoom.us/j/88673015697?pwd=eFYxVEFkUXRKT3czbVdta2FtVWRoZz09
+* ミーティングID: 886 7301 5697
+* パスコード: 815955
 
 ### 第1回 2021/05/13 (木) 17:00--19:00 (延長あり)
 * 講師 水越彗太 (mzks@stu.kobe-u.ac.jp)
