@@ -24,7 +24,9 @@ brew install gcc
 brew install cmake
 brew install wget
 brew install xquartz
+brew install libx11
 ```
+libx11 追記: 2021 5/6
 
 コンパイルする場所を用意する.
 ```
