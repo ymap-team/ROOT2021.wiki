@@ -1,6 +1,6 @@
 ## Slack参加用リンク
 
-リンク (5月16日に無効になります)
+リンク (6月12日に無効になります)
 
 https://join.slack.com/t/ymaproot2021/shared_invite/zt-p1tcj6va-N0vt~Mmk2WLAgSaOApcC~Q
 
