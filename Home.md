@@ -53,6 +53,9 @@ https://us06web.zoom.us/j/88673015697?pwd=eFYxVEFkUXRKT3czbVdta2FtVWRoZz09　<br
 ### 第2回 2021/05/20 (木) 17:00--19:00 (延長あり)
 * 講師 水越彗太 (mzks@stu.kobe-u.ac.jp)
 * 統計基礎, ヒストグラム
+* [資料](https://github.com/ymap-team/ROOT2021/files/6513422/root_lec_2021_mzks_day2.pdf)
+
+
 ### 第3回 2021/05/27 (木) 17:00--19:00 (延長あり)
 * 講師 調整中
 ### 第4回 2021/06/03 (木) 17:00--19:00 (延長あり)
