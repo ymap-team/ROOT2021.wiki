@@ -57,7 +57,10 @@ https://us06web.zoom.us/j/88673015697?pwd=eFYxVEFkUXRKT3czbVdta2FtVWRoZz09　<br
 
 
 ### 第3回 2021/05/27 (木) 17:00--19:00 (延長あり)
-* 講師 調整中
+* 講師 細川佳志 (hosokawa@awa.tohoku.ac.jp)
+* TF1, フィッティング, TTree
+
+
 ### 第4回 2021/06/03 (木) 17:00--19:00 (延長あり)
 * 講師 調整中
 ### 予備回 日程調整中
