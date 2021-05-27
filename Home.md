@@ -62,7 +62,9 @@ https://us06web.zoom.us/j/88673015697?pwd=eFYxVEFkUXRKT3czbVdta2FtVWRoZz09　<br
 * [資料](https://github.com/ymap-team/ROOT2021/files/6551262/lecture-day03_v2.pdf)
 
 ### 第4回 2021/06/03 (木) 17:00--19:00 (延長あり)
-* 講師 調整中
+* 講師 中村輝石
+* TGraph, TH2, +α
+
 ### 予備回 日程調整中
 * 講師 調整中
 
