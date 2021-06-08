@@ -66,7 +66,7 @@ https://us06web.zoom.us/j/88673015697?pwd=eFYxVEFkUXRKT3czbVdta2FtVWRoZz09　<br
 * [資料](https://github.com/ymap-team/ROOT2021/files/6589948/kisekinakamura_20210603_ROOT_day4.pdf)
 
 ### 予備回 2021/06/10 (木) 17:00--19:00 (延長あり)
-* 講師 YMAP有志　(進行：中村輝石)
+* 講師 中村輝石，YMAP有志
 * ROOTを含んだC++コードのコンパイル，なんでも質問受け付けます, +α
 * 資料なし
 
