@@ -68,7 +68,7 @@ https://us06web.zoom.us/j/88673015697?pwd=eFYxVEFkUXRKT3czbVdta2FtVWRoZz09　<br
 ### 予備回 2021/06/10 (木) 17:00--19:00 (延長あり)
 * 講師 中村輝石，YMAP有志
 * ROOTを含んだC++コードのコンパイル，なんでも質問受け付けます, +α
-* 資料なし
+* [資料](https://github.com/ymap-team/ROOT2021/files/6630653/kisekinakamura_20210610_ROOT_day5.pdf)
 
 ## 問合せ先
 世話人：細川 佳志
