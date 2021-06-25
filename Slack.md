@@ -1,8 +1,8 @@
 ## Slack参加用リンク
 
-リンク (6月12日に無効になります)
+リンク
 
-https://join.slack.com/t/ymaproot2021/shared_invite/zt-p1tcj6va-N0vt~Mmk2WLAgSaOApcC~Q
+https://join.slack.com/t/ymaproot2021/shared_invite/zt-s5tfddkk-wQqFcHryDP0nziFEvqBTfg
 
 へアクセスします。ROOT講習会の登録フォームで入力したメールアドレスを入力します。しばらくするとメールが届きます。
 
