@@ -2,7 +2,7 @@
 
 リンク
 
-https://join.slack.com/t/ymaproot2021/shared_invite/zt-s5tfddkk-wQqFcHryDP0nziFEvqBTfg
+`リンクは削除しました。`
 
 へアクセスします。ROOT講習会の登録フォームで入力したメールアドレスを入力します。しばらくするとメールが届きます。
 
